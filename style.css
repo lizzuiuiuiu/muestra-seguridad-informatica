@@ -1,0 +1,173 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#111827;
+    color:white;
+}
+
+nav{
+    background:#0f172a;
+    padding:15px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    position:fixed;
+    width:100%;
+}
+
+nav h2{
+    color:cyan;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:20px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+}
+
+nav a:hover{
+    color:cyan;
+}
+
+header{
+    height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:20px;
+
+    background:
+    linear-gradient(rgba(0,0,0,.7), rgba(0,0,0,.7)),
+    url("https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=1200");
+
+    background-size:cover;
+    background-position:center;
+}
+
+header h1{
+    font-size:55px;
+    margin-bottom:20px;
+}
+
+header p{
+    width:70%;
+    line-height:1.6;
+    margin-bottom:30px;
+}
+
+header button{
+    padding:15px 30px;
+    border:none;
+    border-radius:10px;
+    background:cyan;
+    font-weight:bold;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+header button:hover{
+    transform:scale(1.05);
+}
+
+section{
+    padding:100px 10%;
+}
+
+.titulo{
+    text-align:center;
+    margin-bottom:50px;
+    color:cyan;
+    font-size:40px;
+}
+
+.contenedor{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    flex-wrap:wrap;
+}
+
+.card{
+    background:#1e293b;
+    width:300px;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 0 10px rgba(0,0,0,.5);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card h3{
+    margin-bottom:15px;
+    color:cyan;
+}
+
+.card p{
+    line-height:1.5;
+}
+
+.lista{
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+}
+
+.item{
+    background:#1e293b;
+    padding:20px;
+    border-left:5px solid cyan;
+    border-radius:10px;
+}
+
+.quiz{
+    text-align:center;
+}
+
+.quiz h3{
+    margin-bottom:20px;
+}
+
+.quiz button{
+    padding:15px 20px;
+    margin:10px;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.quiz button:hover{
+    transform:scale(1.05);
+}
+
+#resultado{
+    margin-top:20px;
+    color:cyan;
+    font-size:20px;
+}
+
+.integrantes{
+    text-align:center;
+}
+
+footer{
+    background:black;
+    padding:30px;
+    text-align:center;
+}
